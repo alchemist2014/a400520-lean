@@ -1,5 +1,7 @@
 # OEIS A400520: proof that a(n) > 0 for all n
 
+Formal verification overview: https://alchemist2014.github.io/verification.html (no manuscript page yet)
+
 [A400520](https://oeis.org/A400520): a(n) is the least multiplier k such that either n*k or n*k+1 is a square,
 and either n*k or n*k+1 is a triangular number, or -1 if no such k exists. The entry conjectures a(n) > 0.
 
