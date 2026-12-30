@@ -35,5 +35,7 @@ The proof and Lean formalization were produced by an AI system, Claude Opus 5.5 
 
 License: Apache-2.0.
 
+Lemmas from this repository are also collected in the lemma library: https://github.com/alchemist2014/open-problem-lemmas
+
 ---
 Research directed by Jamar Johnson, independent researcher. ORCID: https://orcid.org/0009-0006-2122-6991 · Research website: https://alchemist2014.github.io/ · Google Scholar: https://scholar.google.com/citations?user=DAL8p6wAAAAJ
